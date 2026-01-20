@@ -1,0 +1,7 @@
+{
+  "name": "Logos AI Designer",
+  "description": "Una aplicación avanzada impulsada por Gemini para generar logotipos profesionales y personalizados a partir de descripciones de texto.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
